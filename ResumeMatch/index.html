@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ResumeMatch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="--accent:#5142bc">
+<header><strong><i>◎</i> ResumeMatch</strong><small>Local processing &nbsp; / &nbsp; BCA</small></header>
+<main>
+<h1>Find the gaps in your résumé.</h1><p>Compare your experience with a job description. Your files stay in this tab.</p>
+<div id="notice" role="status"></div>
+<div class="columns">
+<section><h2>01 &nbsp; Résumé</h2>
+<input id="file" type="file" accept=".pdf,.docx,.txt" aria-label="Upload résumé">
+<small>PDF, DOCX or TXT · 10 MB max</small>
+<textarea id="resume" aria-label="Résumé text" placeholder="Upload or paste your résumé. Review extracted text before comparing."></textarea></section>
+<section><h2>02 &nbsp; Job requirements</h2>
+<textarea id="job" aria-label="Job description" placeholder="Paste a job description here…"></textarea>
+<label>Extra skills to track, comma separated
+<input style="width:100%" id="extra" placeholder="e.g. Jira, Figma, SAP"></label></section></div>
+<div class="row"><button class="primary" id="match">Compare skills →</button>
+<button id="sample">Load example</button><button id="reset">Clear all</button></div>
+<p>Each recognised skill counts once. Extra skills are treated as requirements. This is keyword coverage, not a hiring prediction.</p>
+<section id="results" hidden aria-live="polite"><div class="row">
+<strong id="score"></strong><button class="push" id="export">Download report</button><button id="print">Print / Save PDF</button></div>
+<progress max="100" id="meter"></progress>
+<h3>Found in both</h3><div id="found"></div>
+<h3>Missing from résumé</h3><div id="missing"></div>
+<h3>Other résumé skills</h3><div id="other"></div>
+<h3>Next steps</h3><div id="tips"></div></section>
+</main>
+<script src="vendor/jszip.min.js"></script>
+<script type="module" src="app.js"></script>
+</body></html>

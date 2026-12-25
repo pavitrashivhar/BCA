@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PortfolioPilot • Studio</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><strong><i>➤</i> PortfolioPilot</strong><small id="saved"></small><button id="reset">Reset</button><button class="primary" id="download">↓ Export HTML</button></header>
+<main><aside>
+<h2>Portfolio editor</h2>
+<form id="github"><input required aria-label="GitHub username" placeholder="GitHub username" maxlength="39" pattern="[A-Za-z0-9\-]+"><button>Import</button></form>
+<p id="status" role="status">Try the sample or import a public GitHub profile.</p>
+<nav><button>Profile</button><button>Projects</button><button>Design</button></nav>
+<section id="editor"></section>
+</aside>
+<article><div class="bar"><b>Live preview</b><button id="desktop" aria-pressed="true">Desktop</button><button id="mobile">Mobile</button><button id="expand" title="Toggle expanded preview">⛶ Expand</button></div>
+<iframe title="Portfolio preview" sandbox="allow-popups allow-popups-to-escape-sandbox"></iframe></article></main>
+<script src="portfolio.js"></script><script src="app.js"></script></body></html>

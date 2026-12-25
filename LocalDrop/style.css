@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6fa;color:#192338;font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+header,main{padding:0 max(5%,(100% - 1140px)/2)}
+header,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{background:white;justify-content:space-between;min-height:72px;border-bottom:1px solid #dae0ec}
+strong{font-size:21px;letter-spacing:-.7px}i{display:inline-grid;place-items:center;width:36px;height:36px;background:var(--accent);color:white;border-radius:11px;font-style:normal}
+main{padding-block:35px 80px}h1{font-size:clamp(30px,4vw,48px);line-height:1.1;margin:0;letter-spacing:-1.8px}
+h2{font-size:20px;margin:0 0 12px}h3{margin:16px 0 6px}
+p,small{color:#59677d}p{margin:10px 0 20px}
+.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+section,article{background:white;border:1px solid #e0e5ef;border-radius:18px;padding:24px;margin-bottom:18px;box-shadow:0 5px 14px #19233805;min-width:0;overflow-wrap:anywhere}
+button,input,select,textarea,.pick{font:inherit;border:1px solid #ced6e3;background:white;color:inherit;border-radius:10px;padding:10px 14px;min-width:0;max-width:100%}
+button,.pick{font-weight:600;cursor:pointer}button:hover,.pick:hover{background:#eef2f8}
+.primary{background:var(--accent);color:white;border-color:transparent}.primary:hover{background:var(--accent);filter:brightness(.9)}
+button:disabled{opacity:.55;cursor:wait}input[type=file]{width:100%;border:dashed 2px #c4cee1;background:#f7f9fc;padding:18px}
+input::file-selector-button{cursor:pointer;padding:8px 12px;border:0;background:#e4eaf5;border-radius:7px;margin-right:10px}
+textarea{width:100%;resize:vertical;min-height:200px;margin:12px 0}
+#notice:not(:empty){padding:12px 15px;margin:15px 0;border-radius:10px;background:#fff1d9;color:#764600}
+.push{margin-left:auto}.stack>*{margin-bottom:12px}progress{width:100%;accent-color:var(--accent)}
+a{color:var(--accent)}[hidden]{display:none!important}
+@media(max-width:760px){.columns{display:block}section,article{padding:16px}header small{font-size:11px}}
+

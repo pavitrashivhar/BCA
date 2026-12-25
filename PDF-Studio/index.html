@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDF-Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="--accent:#b03645">
+<header><strong><i>▤</i> PDF Studio</strong><small>Local processing &nbsp; / &nbsp; BCA</small></header>
+<main>
+<h1>Build the PDF you need.</h1><p>Combine documents, organise pages and export a new copy. Your originals stay untouched.</p>
+<div id="notice" role="status"></div>
+<section>
+<div class="row"><input style="flex:1;min-width:min(250px,100%)" id="files" type="file" accept=".pdf,application/pdf" multiple aria-label="Choose PDF documents">
+<button id="sample">Try sample PDF</button><button id="clear">Clear</button></div>
+<p id="summary">Add one or more PDFs · 50 MB and 150 pages per workspace</p>
+<div id="controls" hidden>
+<div class="row"><label for="range">Page order</label><input id="range" placeholder="All pages, or 3, 1-2" style="flex:1">
+<button id="apply">Apply range</button><button id="undo">Undo</button></div>
+<p>Use the current page positions. Apply range keeps only the listed pages, in that order.</p>
+<div class="row"><select aria-label="Output type" id="mode">
+<option value="normal">Merge / Save PDF</option>
+<option value="split">Split into individual PDFs (.zip)</option>
+<option value="compact">Compress as images</option></select>
+<select aria-label="Compression quality" id="quality" hidden><option value=".72">Balanced</option><option value=".48">Smallest</option><option value=".9">High quality</option></select>
+<label><input type="checkbox" id="numbers"> Page numbers</label>
+<button class="primary push" id="export">Download</button></div>
+<p id="warning" hidden>Image compression removes searchable text, links and forms. Results may be larger for text-only files.</p>
+</div>
+<div id="status" role="status"></div></section>
+<div id="pages"></div>
+<dialog><button id="close">Close preview</button><div id="preview"></div></dialog>
+</main>
+<script src="vendor/pdf-lib.min.js"></script><script src="vendor/jszip.min.js"></script>
+<script type="module" src="app.js"></script>
+</body></html>

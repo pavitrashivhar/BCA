@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LocalDrop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="--accent:#006e63">
+<header><strong><i>↥</i> LocalDrop</strong><small>Private network &nbsp; / &nbsp; BCA</small></header>
+<main>
+<h1>Send files nearby.</h1><p>Move files between your phone and computer on the same trusted Wi-Fi.</p>
+<div id="notice" role="status"></div>
+<div class="columns">
+<section class="stack" id="pair" hidden>
+<h2>01 &nbsp; Connect a device</h2>
+<p>Use only on trusted Wi-Fi. Anyone with the link can send and download files. Traffic is unencrypted.</p>
+<button id="start" class="primary">Start sharing</button>
+<div id="invite" hidden>
+<select aria-label="Network address" id="address"></select>
+<div id="qr"></div><a id="url"></a>
+<p id="timer"></p><button id="stop">Stop & clear files</button>
+</div></section>
+<div id="room" hidden>
+<section class="stack"><h2>Send files</h2>
+<input aria-label="Choose files" type="file" id="files" multiple>
+<small>200 MB per file · 500 MB total · temporary storage</small>
+<button class="primary" id="send">Send selected files</button>
+<progress hidden id="bar" max="100"></progress><div id="status" role="status"></div></section>
+<section><h2>Shared files</h2><div id="list"></div></section>
+</div></div>
+</main>
+
+<script type="module" src="app.js"></script>
+</body></html>

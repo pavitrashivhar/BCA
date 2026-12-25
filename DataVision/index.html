@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DataVision</title><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="style.css"></head>
+<body><header><strong><i>▥</i> DataVision</strong><div class="row"><button id="sample">Sample data</button><button id="open" class="primary">↑ Import data</button><input hidden type="file" id="file" accept=".csv,.xlsx,.tsv"></div></header>
+<main><div class="row"><h1>Data overview</h1><button class="push" id="report">↓ HTML report</button><button id="print">Print / PDF</button></div>
+<p>Drop a CSV, TSV or Excel (.xlsx) file here. Your data stays in this browser tab.</p>
+<div id="notice" role="alert"></div>
+<section class="row filters"><b id="source"></b><select id="sheet" aria-label="Worksheet" hidden></select><input class="push" type="search" placeholder="Search all columns" aria-label="Search" id="search"><select aria-label="Filter column" id="filter"></select><select aria-label="Filter value" id="value"></select><button id="reset">Reset</button></section>
+<div id="summary" aria-live="polite"></div>
+<section><div class="row tools"><h2>Breakdown</h2>
+<label class="push">Group by <select id="group"></select></label><label>Measure <select id="metric"></select></label>
+<select aria-label="Calculation" id="op"><option>Sum</option><option>Average</option><option>Count</option></select>
+<select aria-label="Chart type" id="chart"><option>Bars</option><option>Line</option><option>Donut</option></select></div>
+<h3 id="title"></h3><div id="plot"></div><small id="caption"></small></section>
+<section><div class="row"><h2 id="total"></h2><button class="push" id="download">↓ Filtered CSV</button></div>
+<div id="table"></div><div class="row pager"><button id="back">Previous</button><span id="page"></span><button id="next">Next</button></div></section></main>
+<script src="vendor/jszip.min.js"></script><script type="module" src="app.mjs"></script></body></html>

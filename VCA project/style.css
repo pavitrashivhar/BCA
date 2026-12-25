@@ -1,0 +1,30 @@
+*{box-sizing:border-box}body{margin:0;color:#222235;font:14px system-ui;background:white}
+header,.bar,form,nav,.row,strong{display:flex;align-items:center;gap:9px}
+header{padding:14px 3%;border-bottom:1px solid #dedee7}
+strong{font-size:21px;letter-spacing:-1px;margin-right:auto}
+i{background:#5946da;color:white;border-radius:10px;padding:3px 8px;transform:rotate(-25deg)}
+small,p{color:#66667b;font-size:12px}
+button,input,textarea,select{font:inherit;border:1px solid #dcdce6;background:white;color:inherit;border-radius:9px;padding:10px 12px;min-width:0}
+button{cursor:pointer;font-weight:600;font-size:13px}
+button:hover,[aria-pressed=true]{color:#533bd3;background:#eeeaff}
+.primary,form button{background:#5842d6;color:white;border-color:transparent}
+.primary:hover,form button:hover{background:#4330ab;color:white}
+main{display:grid;grid-template-columns:370px 1fr;height:calc(100dvh - 69px)}
+aside,article{padding:24px;overflow:auto}
+h2{margin:0 0 18px;letter-spacing:-.6px}
+input:not([type=checkbox]),textarea,select{width:100%;margin-top:6px;font-weight:400}
+form input:not([type=checkbox]){margin:0}
+textarea{resize:vertical;min-height:90px}
+nav{margin:20px 0;background:#f4f4f9;padding:4px;border-radius:10px;gap:0}
+nav button{flex:1;background:transparent;border:none}
+nav [aria-pressed=true]{background:white;box-shadow:0 1px 5px #2221}
+label{display:block;margin:14px 0;font-weight:600;font-size:13px}
+article{background:#f1f2f8;display:flex;flex-direction:column;align-items:center}
+.bar{width:100%;margin-bottom:18px}
+.bar b{margin-right:auto}.bar b:before{content:'●';color:#29af83;margin-right:8px}
+iframe{width:100%;flex:1;border:0;border-radius:14px;box-shadow:0 6px 30px #23213913;background:white}
+.phone{max-width:390px}
+.full{position:fixed;inset:0;z-index:2}
+details{padding:14px 0;border-bottom:1px solid #ddd;overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:600}.row{flex-wrap:wrap}
+@media(max-width:850px){main{display:block;height:auto}article{height:85dvh;padding:12px}.full{height:100dvh}small{display:none}strong{font-size:16px}button{padding:9px 7px}.bar{gap:4px;font-size:12px}i{display:none}}

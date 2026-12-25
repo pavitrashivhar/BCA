@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch YouTube-Clone",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/server.js",
+      "console": "internalConsole",
+      "serverReadyAction": {
+        "pattern": "Ready (http://127.0.0.1:[0-9]+)",
+        "action": "openExternally",
+        "uriFormat": "%s"
+      }
+    }
+  ]
+}
